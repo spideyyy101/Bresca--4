@@ -161,3 +161,6 @@
   .mobile-cart-count{display:grid;place-items:center;min-width:21px;height:21px;padding:0 5px;border:1px solid var(--brown);border-radius:50%;font-size:10px;font-weight:700;line-height:1}
 }
 @media(max-width:600px){.mobile-cart-trigger{right:12px}}
+
+/* Keep the desktop BAG arrow at its original text size. */
+@media(min-width:901px){.header .cart-trigger .bag-icon{font-size:10px!important}}
