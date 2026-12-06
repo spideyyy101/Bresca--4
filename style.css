@@ -70,7 +70,7 @@
 
 /* Artisanal Love Notes Cards */
 .testimonial{background:#4e3424;color:#fff8e9;text-align:center;padding:clamp(90px,12vw,160px) 8vw;position:relative;overflow:hidden;border-radius:0!important}
-.testimonial:before,.testimonial:after{content:'✳';position:absolute;color:#e9b83e20;font-size:clamp(150px,25vw,330px);line-height:1;pointer-events:none}
+.testimonial:before,.testimonial:after{content:'✳\FE0E';position:absolute;color:#e9b83e20;font-size:clamp(150px,25vw,330px);line-height:1;pointer-events:none}
 .testimonial:before{left:-4%;top:4%}.testimonial:after{right:-4%;bottom:-12%}
 .testimonial-inner{position:relative;z-index:1;max-width:1040px;margin:auto}
 .testimonial .quote-mark{font:120px/.6 'DM Serif Display',serif;color:#efb323}
