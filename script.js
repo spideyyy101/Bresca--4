@@ -1,5 +1,5 @@
-/* BRESCA PROTOTYPE SETTINGS — replace the sample WhatsApp number before owner handoff. */
-const BRESCA_WHATSAPP = '919767074866'; // Temporary testing number, international format, digits only.
+/* BRESCA CONTACT SETTINGS — final WhatsApp number. */
+const BRESCA_WHATSAPP = '918208587491'; // Final contact number, international format, digits only.
 const BRESCA_INSTAGRAM_URL = 'https://www.instagram.com/bresca_bygovind?jplx=YXl3emo2d2V4dTlh';
 const currency = '₹';
 
