@@ -189,7 +189,8 @@
       <form id="checkout-form">
         <label>Your name<input required name="name" placeholder="Name" autocomplete="name"></label>
         <label>When would you like it?<input name="date" type="date" id="order-date"></label>
-        <label>Pickup or delivery?<select name="method"><option>Pickup (confirm details)</option><option>Delivery (confirm availability)</option></select></label>
+        <label>Pickup or delivery?<select name="method" id="delivery-method"><option value="Pickup">Pickup</option><option value="Delivery">Delivery</option></select></label>
+        <label id="delivery-address-group" style="display:none">Delivery address<textarea name="address" id="delivery-address" rows="3" placeholder="Enter your complete delivery address"></textarea></label>
         <label>Anything else?<textarea name="notes" rows="3" placeholder="Message, occasion or preferences"></textarea></label>
         <button class="button button-dark" type="submit">Place order on WhatsApp <span>↗&#xFE0E;</span></button>
         <small>Your message opens in your WhatsApp. Govind can reply directly to confirm the order.</small>
